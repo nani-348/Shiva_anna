@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /js/
+Disallow: /css/
+
+# Allow search engines to crawl all pages
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://bhagavathiitsolutions.com/sitemap.xml
